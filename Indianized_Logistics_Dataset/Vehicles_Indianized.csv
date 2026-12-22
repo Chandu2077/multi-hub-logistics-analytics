@@ -1,0 +1,46 @@
+﻿Purchase Date,Vehicle ID,Vehicle Model,Vehicle Status,Breakdown,Maintenance count Alert,Vehicle Code,Registration Number
+22-07-2022,1,Tata Winger Cargo,Active,5,0,FT-001,MH-04-AB-1412
+05-10-2019,2,BharatBenz 1617R,Maintenance,25,1,FT-002,HR-55-AB-1585
+13-10-2022,3,Tata Winger Cargo,Active,11,0,FT-003,KA-51-AB-1758
+12-11-2020,4,Mahindra Supro Profit Truck,Active,7,0,FT-004,TS-07-AB-1931
+07-10-2021,5,Mahindra Bolero Pik-Up,Maintenance,11,1,FT-005,GJ-01-AB-2104
+11-12-2020,6,BharatBenz 1617R,Active,15,0,FT-006,WB-11-AB-2277
+25-01-2020,7,Force Traveller Delivery Van,Active,13,0,FT-007,MH-04-CD-2450
+25-01-2020,8,BharatBenz 1617R,Active,5,0,FT-008,HR-55-CD-2623
+18-03-2019,9,Eicher Pro 2049,Active,17,0,FT-009,KA-51-CD-2796
+20-12-2019,10,BharatBenz 1617R,Active,28,0,FT-010,TS-07-CD-2969
+12-05-2021,11,Tata Winger Cargo,Active,15,0,FT-011,GJ-01-CD-3142
+28-09-2023,12,Tata Prima 2825.K,Active,5,0,FT-012,WB-11-CD-3315
+19-06-2021,13,Eicher Pro 2049,Active,13,0,FT-013,MH-04-EF-3488
+10-11-2019,14,Tata Winger Cargo,Active,10,0,FT-014,HR-55-EF-3661
+26-02-2023,15,Mahindra Bolero Pik-Up,Active,15,0,FT-015,KA-51-EF-3834
+11-01-2021,16,Tata Winger Cargo,Active,10,0,FT-016,TS-07-EF-4007
+10-03-2023,17,Mahindra Supro Profit Truck,Active,3,0,FT-017,GJ-01-EF-4180
+11-02-2023,18,Ashok Leyland Dost+,Active,7,0,FT-018,WB-11-EF-4353
+22-12-2020,19,Force Traveller Delivery Van,Active,14,0,FT-019,MH-04-GH-4526
+24-03-2018,20,BharatBenz 1617R,Maintenance,24,1,FT-020,HR-55-GH-4699
+12-11-2020,21,Tata Prima 2825.K,Active,7,0,FT-021,KA-51-GH-4872
+05-01-2022,22,Force Traveller Delivery Van,Maintenance,3,1,FT-022,TS-07-GH-5045
+18-12-2021,23,Mahindra Supro Profit Truck,Active,5,0,FT-023,GJ-01-GH-5218
+24-06-2018,24,Force Traveller Delivery Van,Maintenance,17,1,FT-024,WB-11-GH-5391
+10-03-2019,25,Ashok Leyland Dost+,Maintenance,23,1,FT-025,MH-04-JK-5564
+19-10-2022,26,Tata Winger Cargo,Active,12,0,FT-026,HR-55-JK-5737
+01-11-2020,27,Ashok Leyland Dost+,Maintenance,14,1,FT-027,KA-51-JK-5910
+16-04-2020,28,Force Traveller Delivery Van,Active,5,0,FT-028,TS-07-JK-6083
+26-04-2021,29,Mahindra Supro Profit Truck,Maintenance,7,1,FT-029,GJ-01-JK-6256
+11-04-2018,30,Tata Ace Gold,Maintenance,22,1,FT-030,WB-11-JK-6429
+06-04-2021,31,Tata Winger Cargo,Active,17,0,FT-031,MH-04-LM-6602
+14-04-2022,32,Mahindra Bolero Pik-Up,Active,1,0,FT-032,HR-55-LM-6775
+25-10-2020,33,Force Traveller Delivery Van,Active,16,0,FT-033,KA-51-LM-6948
+08-08-2019,34,Tata Prima 2825.K,Active,10,0,FT-034,TS-07-LM-7121
+28-02-2022,35,BharatBenz 1617R,Maintenance,9,1,FT-035,GJ-01-LM-7294
+15-08-2019,36,BharatBenz 1617R,Active,19,0,FT-036,WB-11-LM-7467
+13-07-2023,37,BharatBenz 1617R,Active,9,0,FT-037,MH-04-NP-7640
+06-01-2023,38,Tata Ace Gold,Active,11,0,FT-038,HR-55-NP-7813
+19-10-2019,39,Tata Winger Cargo,Active,7,0,FT-039,KA-51-NP-7986
+22-02-2020,40,Tata Ace Gold,Maintenance,13,1,FT-040,TS-07-NP-8159
+26-10-2018,41,BharatBenz 1617R,Active,19,0,FT-041,GJ-01-NP-8332
+26-05-2020,42,Eicher Pro 2049,Active,14,0,FT-042,WB-11-NP-8505
+23-03-2019,43,Tata Prima 2825.K,Maintenance,19,1,FT-043,MH-04-QR-8678
+07-06-2023,44,Tata Prima 2825.K,Active,0,0,FT-044,HR-55-QR-8851
+14-05-2023,45,Tata Winger Cargo,Active,5,0,FT-045,KA-51-QR-9024

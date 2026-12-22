@@ -1,0 +1,5 @@
+﻿Rate ID,Vehicle Type,Capacity Class,Base Freight Cost INR,SLA Delay Penalty INR,Cancellation Admin Fee INR
+1,Van,Light Commercial (Up to 1.5T),1850,450,250
+2,Pickup,Mini Truck / SCV (1.5T-2.5T),2600,650,350
+3,Truck,Medium / Heavy Truck (10T-16T),5400,1400,700
+4,Container Truck,Heavy Line-Haul Container (20T-32T),8200,2200,1000
